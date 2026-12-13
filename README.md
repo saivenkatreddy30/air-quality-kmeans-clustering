@@ -58,13 +58,25 @@ The clusters show different patterns in the selected features:
 
 These results show how K-Means groups observations based on similarities in the selected environmental features.
 
-## Visualizations
+## Project Visualizations
 
-The notebook includes the following visualizations:
+### 1. Initial Data Distribution
 
-- Scatter plot of PM2.5 against Temperature.
-- Elbow Method graph for selecting the number of clusters.
-- Final K-Means clustering plot showing the three clusters and their centroids.
+The scatter plot shows the distribution of PM2.5 and Temperature before clustering.
+
+![PM2.5 vs Temperature](images/initial_scatter_plot.png)
+
+### 2. Elbow Method
+
+The Elbow Method graph compares SSE values for different numbers of clusters. Based on the curve, K = 3 was selected.
+
+![Elbow Method](images/elbow_method.png)
+
+### 3. K-Means Clustering
+
+The final visualization shows the three clusters formed by K-Means, along with their centroids.
+
+![K-Means Clustering](images/kmeans_clusters.png)
 
 ## Project Structure
 
@@ -77,6 +89,11 @@ air-quality-kmeans-clustering/
 ├── notebooks/
 │   └── air_quality_clustering.ipynb
 │
+├── images/
+│   ├── initial_scatter_plot.png
+│   ├── elbow_method.png
+│   └── kmeans_clusters.png
+│
 └── README.md
 ```
 
@@ -84,7 +101,12 @@ air-quality-kmeans-clustering/
 
 To run this project locally:
 
-1. Clone the repository.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/saivenkatreddy30/air-quality-kmeans-clustering.git
+```
+
 2. Install the required libraries:
 
 ```bash
@@ -92,4 +114,5 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 ```
 
 3. Open the notebook inside the `notebooks` folder using Jupyter Notebook or VS Code.
+
 4. Run the cells sequentially to reproduce the analysis and visualizations.
